@@ -1,5 +1,5 @@
 # Welcome to the TERSI-labelmkr wiki!<br>
-<br><br><br><br>
+<br>
 # 功能界面：<br>
 该软件界面无菜单，分左中右三部分。<br>
 该软件原先设计的是用来标注的，且标注模式是画一个矩形，然后点无数个点，生成图片对应的标注文件。<br>
