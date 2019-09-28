@@ -1,5 +1,6 @@
 # Welcome to the TERSI-labelmkr wiki!<br>
-
+<br>
+# 功能界面
 该软件界面无菜单，分左中右三部分。<br>
 该软件原先设计的是用来标注的，且标注模式是画一个矩形，然后点无数个点，生成图片对应的标注文件。<br>
 如果想标注矩形做CNN训练，请使用[labelImg工具](https://github.com/tzutalin/labelImg)。<br>
@@ -23,3 +24,14 @@
 <br>
 右：<br>
 图片列表展示<br>
+<br>
+# 快捷键：<br>
+open: Ctrl+O<br>
+open dir: Ctrl+u<br>
+change save dir: Ctrl+r<br>
+open next image: d<br>
+open prev image: a<br>
+verify image: whitespace<br>
+test label: t<br>
+test sample: s  查看下一个图片的标注信息：Enter<br>
+delete img: Delete <br>
