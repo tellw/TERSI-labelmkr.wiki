@@ -45,7 +45,8 @@ clear: e<br>
 "TERSI-labelmkr.exe路径名" ?.png #打开单个图片文件
 "TERSI-labelmkr.exe路径名" ?.png ?.jpg ?.gif ... #一次打开多个图片文件
 "TERSI-labelmkr.exe路径名" dirname #打开某目录下的所有图片文件
-```<br>
+```
 <br>
+
 # 其他技巧：<br>
 1. 若画布中的图片过大，在标注时你可按Alt键加鼠标滚轮左右移动，鼠标滚轮进行上下移动。
