@@ -39,14 +39,13 @@ delete img: Delete <br>
 crop and save: c<br>
 clear: e<br>
 <br>
-# 命令行使用：以exe文件举例(若是使用python文件在命令行中运行，我想你一定会）：
+# 命令行使用：<br>
+以exe文件举例(若是使用python文件在命令行中运行，我想你一定会）：<br>
 ```bash
 "TERSI-labelmkr.exe路径名" ?.png #打开单个图片文件
 "TERSI-labelmkr.exe路径名" ?.png ?.jpg ?.gif ... #一次打开多个图片文件
 "TERSI-labelmkr.exe路径名" dirname #打开某目录下的所有图片文件
-```
-<br>
-<br>
+```<br>
 <br>
 # 其他技巧：<br>
 1. 若画布中的图片过大，在标注时你可按Alt键加鼠标滚轮左右移动，鼠标滚轮进行上下移动。
